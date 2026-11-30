@@ -1,4 +1,4 @@
-﻿using System;
+﻿//using System;
 
 //public class lab2
 //{
@@ -8,3 +8,19 @@
 //        Console.WriteLine(@class);   // iin this way we can use reserved words as variable names
 //    }
 //}
+
+
+
+using System;
+
+public class lab2
+{
+
+    public static void Main(string[] args)
+    {
+        Console.WriteLine("Enter your name:");
+        string name = Console.ReadLine();
+        Console.WriteLine(name);
+
+    }
+}
