@@ -5,7 +5,7 @@ class lab2
     public static void Main(string[] args)
     {
         Console.WriteLine("enter a number:");
-         int a = int.Parse(Console.ReadLine());
+         int absc  = int.Parse(Console.ReadLine());
 
         Console.WriteLine("enter another number");
         int b = int.Parse(Console.ReadLine());
@@ -13,4 +13,4 @@ class lab2
         Console.WriteLine(a + b);
 
     }
-}
+}  
