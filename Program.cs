@@ -5,6 +5,6 @@ public class program
 {
     public static void Main(string[] args)
     {
-        Console.WriteLine("HEllo, world!");
+        Console.WriteLine("HEllo, ram");
     }
 }
