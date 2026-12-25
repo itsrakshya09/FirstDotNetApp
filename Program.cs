@@ -1,16 +1,22 @@
-﻿
-using System;
+﻿using System;
+public class Program
+{
+    public static void Main(string[] args)
+    {
+        try
+        {
 
-public class AgeWalaProgram { 
+            int age = -5;
+            if (age < 0)
+            {
+                throw new Exception("age cant be neg");  //throw is used  in conditions
+            }
+        }
 
-    public static void Main(string[] args) {
-    
-        Console.WriteLine("Enter your age:");
+        catch (Exception ex)
+        {
+            Console.WriteLine(ex.Message);
+        }
 
-        int age = Convert.ToInt32(Console.ReadLine());
-
-        int fage = age + 1;
-
-        Console.WriteLine("you will be" + fage + "next year");
     }
 }
