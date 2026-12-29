@@ -4,11 +4,17 @@ public class Program
 {
     public static void Main(String[] args)
     {
+        Console.WriteLine("Enter a number:");
+        int a = int.Parse(Console.ReadLine());
+        if (a % 2 == 0)
+        {
+            Console.WriteLine("Num is even");
 
-        int a = 10;
-        int b = 29;
-        int c = a + b;
+        }
+        else
+        {
+            Console.Write("number is odd");
+        }
 
-        Console.WriteLine("Addditon of a and b is : " + c );
     }
 }
