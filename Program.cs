@@ -1,22 +1,9 @@
 ﻿using System;
+
 public class Program
 {
-    public static void Main(string[] args)
+    public static void Main(String[] args)
     {
-        try
-        {
-
-            int age = -5;
-            if (age < 0)
-            {
-                throw new Exception("age cant be neg");  //throw is used  in conditions
-            }
-        }
-
-        catch (Exception ex)
-        {
-            Console.WriteLine(ex.Message);
-        }
-
+        Console.WriteLine("Writing again the same code");
     }
 }
