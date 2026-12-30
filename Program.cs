@@ -1,30 +1,37 @@
-﻿// .Positive or Negative Checker – Identify the sign of a number.
-
+﻿//3. Simple Calculator – Addition, subtraction, multiplication and division.
 using System;
-using System.Security.Cryptography;
 
-public class Program
+public class Calculator
 {
+
     public static void Main(string[] args)
     {
+        Console.WriteLine("Enter the num a: ");
+        int a = Convert.ToInt32(Console.ReadLine());
 
-        Console.WriteLine("Enter a number:");
-        int number = Convert.ToInt32(Console.ReadLine());
+        Console.WriteLine("enter the num b: ");
+        int b = Convert.ToInt32(Console.ReadLine());
 
-        if(number== 0)
-        {
-            Console.WriteLine("The number is Zero");
-        }
-        else if (number > 0)
-        {
-            Console.WriteLine("The number is positive");
+        Console.WriteLine("Enter the operation");
+        string ope = Console.ReadLine();
 
-        }
-        else
+        switch (ope)
         {
-            Console.WriteLine("the number is negative");
+            case "+":
+                Console.WriteLine(a + b);
+                break;
+            case "-":
+                Console.WriteLine(a -b);
+                break;
+            case "*":
+                Console.WriteLine(a * b);
+                break;
+            case "/":
+                Console.WriteLine(a / b);
+                break;
         }
+
+
+
     }
 }
-
-
