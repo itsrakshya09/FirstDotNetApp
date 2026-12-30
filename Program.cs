@@ -1,20 +1,51 @@
 ﻿using System;
-
-public class Program
+public class Employee
 {
-    public static void Main(String[] args)
+    private string name;
+    private double salary;
+
+    public string Name
     {
-        Console.WriteLine("Enter a number:");
-        int a = int.Parse(Console.ReadLine());
-        if (a % 2 == 0)
+  
         {
-            Console.WriteLine("Num is even");
-
+            return name;
         }
-        else
+        set
         {
-            Console.Write("number is odd");
+            name = value;
         }
-
     }
+
+    public double Salary
+    {
+        get
+        {
+            return salary;
+
+        }
+        set
+        {
+            if (value >= 0)
+            {
+                salary = value;
+
+            }
+            else
+            {
+                Console.WriteLine("Salary cant be negative");
+            }
+        }
+    }
+
+    
+    public static void Main(string[] args)
+    {
+
+        Employee emp = new Employee();
+        emp.name = "Rakshya khadka";
+        emp.salary = 50000;
+
+        Console.WriteLine("Employee name and salary is: " + emp.name + " " + emp.salary);
+    }
+
 }

@@ -1,0 +1,20 @@
+﻿Level 1 — Basic C# programs
+1. Even or Odd Checker – Check whether a number is even or odd.
+2. Positive or Negative Checker – Identify the sign of a number.
+3. Simple Calculator – Addition, subtraction, multiplication and division.
+4. Age Calculator – Calculate age from birth year.
+5. Temperature Converter – Celsius to Fahrenheit.
+
+Level 2 — Conditional statements
+6. Largest of Three Numbers – Find the biggest number.
+7. Grade Calculator – Display grades based on marks.
+8. Vowel or Consonant Checker – Identify an alphabet.
+9. Leap Year Checker – Check whether a year is a leap year.
+10. Simple Login Simulator – Compare entered credentials with predefined values.
+
+Level 3 — Loops and logic
+11. Multiplication Table Generator
+12. Factorial Calculator
+13. Number Reversal Program
+14. Palindrome Number Checker
+15. Star Pattern Generator
