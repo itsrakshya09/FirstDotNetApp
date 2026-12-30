@@ -1,51 +1,30 @@
-﻿using System;
-public class Employee
+﻿// .Positive or Negative Checker – Identify the sign of a number.
+
+using System;
+using System.Security.Cryptography;
+
+public class Program
 {
-    private string name;
-    private double salary;
-
-    public string Name
-    {
-  
-        {
-            return name;
-        }
-        set
-        {
-            name = value;
-        }
-    }
-
-    public double Salary
-    {
-        get
-        {
-            return salary;
-
-        }
-        set
-        {
-            if (value >= 0)
-            {
-                salary = value;
-
-            }
-            else
-            {
-                Console.WriteLine("Salary cant be negative");
-            }
-        }
-    }
-
-    
     public static void Main(string[] args)
     {
 
-        Employee emp = new Employee();
-        emp.name = "Rakshya khadka";
-        emp.salary = 50000;
+        Console.WriteLine("Enter a number:");
+        int number = Convert.ToInt32(Console.ReadLine());
 
-        Console.WriteLine("Employee name and salary is: " + emp.name + " " + emp.salary);
+        if(number== 0)
+        {
+            Console.WriteLine("The number is Zero");
+        }
+        else if (number > 0)
+        {
+            Console.WriteLine("The number is positive");
+
+        }
+        else
+        {
+            Console.WriteLine("the number is negative");
+        }
     }
-
 }
+
+
