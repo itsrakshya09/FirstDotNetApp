@@ -1,37 +1,18 @@
-﻿//3. Simple Calculator – Addition, subtraction, multiplication and division.
+﻿//4. Age Calculator – Calculate age from birth year.
+
 using System;
-
-public class Calculator
+ public class AgeCalculator
 {
-
-    public static void Main(string[] args)
+    public static void Main(string[] aargs)
     {
-        Console.WriteLine("Enter the num a: ");
-        int a = Convert.ToInt32(Console.ReadLine());
+        int byear, cyear, age;
+        Console.WriteLine("Enter your birthyear:");
+         byear = Convert.ToInt32(Console.ReadLine());
 
-        Console.WriteLine("enter the num b: ");
-        int b = Convert.ToInt32(Console.ReadLine());
+        Console.WriteLine("Enter the current year:");
+         cyear = Convert.ToInt32(Console.ReadLine());
 
-        Console.WriteLine("Enter the operation");
-        string ope = Console.ReadLine();
-
-        switch (ope)
-        {
-            case "+":
-                Console.WriteLine(a + b);
-                break;
-            case "-":
-                Console.WriteLine(a -b);
-                break;
-            case "*":
-                Console.WriteLine(a * b);
-                break;
-            case "/":
-                Console.WriteLine(a / b);
-                break;
-        }
-
-
-
+        age = cyear - byear;
+        Console.WriteLine("Your current age is : " + age );
     }
 }
