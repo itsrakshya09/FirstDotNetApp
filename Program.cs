@@ -1,18 +1,19 @@
-﻿//4. Age Calculator – Calculate age from birth year.
+﻿//5. Temperature Converter – Celsius to Fahrenheit.
 
 using System;
- public class AgeCalculator
+
+public class TempConverter
 {
-    public static void Main(string[] aargs)
+    public static void Main(string[] args)
     {
-        int byear, cyear, age;
-        Console.WriteLine("Enter your birthyear:");
-         byear = Convert.ToInt32(Console.ReadLine());
+        int celsius;
+        double fahrenheit;
 
-        Console.WriteLine("Enter the current year:");
-         cyear = Convert.ToInt32(Console.ReadLine());
+        Console.WriteLine("enter value of celsium:");
+        celsius = Convert.ToInt32(Console.ReadLine());
 
-        age = cyear - byear;
-        Console.WriteLine("Your current age is : " + age );
+        fahrenheit = (celsius * 9 / 5) + 32;
+        Console.WriteLine("Temperature in Fahrenheit: " + fahrenheit);
+
     }
 }
