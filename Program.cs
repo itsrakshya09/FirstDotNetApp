@@ -1,29 +1,28 @@
 ﻿using System;
-using System.Transactions;
-public class Program
+namespace GradeCalulator
 {
-    public static void Main(string[] args)
+    class Program
     {
-        Console.WriteLine("Enter any 3 numbers: ");
-       int num1 = Convert.ToInt32(Console.ReadLine());
-        int num2 = Convert.ToInt32(Console.ReadLine());
-        int num3 = Convert.ToInt32(Console.ReadLine());
-
-        if(num1>num2 && num1 > num3)
+        static void Main(string[] args)
         {
-            Console.WriteLine("Largest num is :" + num1);
+            
+            Console.Write("Enter your score: ");
+            int score = Convert.ToInt32(Console.ReadLine());
+
+            if (score >= 90)
+            {
+                Console.WriteLine("Greatttt, but a single sheet of paper doesnt matter");
+
+            }
+            else if (score >= 80)
+            {
+                Console.WriteLine("Cool, but try being cooler");
+
+            }
+            else if (score <= 45)
+                    {
+                Console.WriteLine("Bro you failed, go study");
+            }
         }
-
-        else if(num2 > num1 && num2 > num3)
-        {
-            Console.WriteLine("Largest num is :" + num2);
-        }
-
-        else if (num3 >num2 && num3 >num1)
-        {
-            Console.WriteLine("Largest num is :" + num3);
-        }
-
-
     }
 }
