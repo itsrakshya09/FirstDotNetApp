@@ -1,27 +1,25 @@
-﻿using System;
-namespace GradeCalulator
+﻿//8. Vowel or Consonant Checker – Identify an alphabet.
+
+using System;
+
+namespace Alphacalculator
 {
-    class Program
+    class program
     {
-        static void Main(string[] args)
+        public static void Main(string[] args)
         {
-            
-            Console.Write("Enter your score: ");
-            int score = Convert.ToInt32(Console.ReadLine());
+            Char aplha;
+            Console.WriteLine("Enter a char:");
+            aplha = Convert.ToChar(Console.ReadLine());
 
-            if (score >= 90)
+            if(aplha == 'a' || aplha == 'e' || aplha == 'i' || aplha == 'o' || aplha == 'u')
             {
-                Console.WriteLine("Greatttt, but a single sheet of paper doesnt matter");
-
+                Console.WriteLine("ITs a vowel");
             }
-            else if (score >= 80)
+
+            else  
             {
-                Console.WriteLine("Cool, but try being cooler");
-
-            }
-            else if (score <= 45)
-                    {
-                Console.WriteLine("Bro you failed, go study");
+                Console.WriteLine("ITs a Consonant");
             }
         }
     }
